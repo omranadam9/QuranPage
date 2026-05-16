@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Quran App</title>
+  <title>Privacy Policy — Al-Mus'haf Al-Mu'allim</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Outfit:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -17,16 +17,11 @@
       --text: #e8e2d9;
       --text-muted: #8a8278;
       --text-soft: #bbb5aa;
-      --green: #4a8c6f;
-      --green-light: #5fac87;
       --radius: 16px;
       --radius-sm: 10px;
     }
-
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
-
     body {
       font-family: 'Outfit', sans-serif;
       background: var(--bg);
@@ -34,460 +29,254 @@
       min-height: 100vh;
       overflow-x: hidden;
     }
-
-    /* ── Ambient background ── */
     body::before {
       content: '';
-      position: fixed;
-      inset: 0;
+      position: fixed; inset: 0;
       background:
         radial-gradient(ellipse 60% 40% at 80% 10%, rgba(212,175,105,0.07) 0%, transparent 60%),
-        radial-gradient(ellipse 50% 50% at 10% 80%, rgba(74,140,111,0.06) 0%, transparent 55%),
-        radial-gradient(ellipse 70% 30% at 50% 50%, rgba(212,175,105,0.03) 0%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
+        radial-gradient(ellipse 50% 50% at 10% 80%, rgba(74,140,111,0.06) 0%, transparent 55%);
+      pointer-events: none; z-index: 0;
     }
-
-    /* ── Geometric corner ornament ── */
     .ornament {
-      position: fixed;
-      width: 220px; height: 220px;
-      opacity: 0.07;
-      pointer-events: none;
-      z-index: 0;
+      position: fixed; width: 220px; height: 220px;
+      opacity: 0.06; pointer-events: none; z-index: 0;
     }
     .ornament-tl { top: -40px; left: -40px; }
     .ornament-br { bottom: -40px; right: -40px; transform: rotate(180deg); }
     .ornament svg { width: 100%; height: 100%; }
 
-    /* ── Page wrapper ── */
     .page {
-      position: relative;
-      z-index: 1;
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
+      position: relative; z-index: 1;
+      max-width: 760px; margin: 0 auto;
+      padding: 52px 24px 88px;
     }
 
-    /* ── Header ── */
+    /* Header */
     header {
-      text-align: center;
-      margin-bottom: 56px;
+      text-align: center; margin-bottom: 52px;
       animation: fadeSlideDown 0.8s ease both;
     }
-
     .app-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--gold-dim);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 8px 20px 8px 12px;
-      margin-bottom: 28px;
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--gold-dim); border: 1px solid var(--border);
+      border-radius: 999px; padding: 8px 22px 8px 12px; margin-bottom: 30px;
     }
     .app-icon {
-      width: 32px; height: 32px;
+      width: 34px; height: 34px;
       background: linear-gradient(135deg, var(--gold), #8b5e2a);
-      border-radius: 8px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 18px;
+      border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 19px;
     }
-    .app-badge span {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--gold);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .arabic-heading {
-      font-family: 'Amiri', serif;
-      font-size: 22px;
-      color: var(--gold);
-      letter-spacing: 0.05em;
-      margin-bottom: 12px;
-      opacity: 0.8;
-    }
-
+    .app-badge span { font-family: 'Amiri', serif; font-size: 17px; color: var(--gold); }
     header h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(38px, 7vw, 58px);
-      font-weight: 300;
-      color: var(--text);
-      letter-spacing: -0.01em;
-      line-height: 1.1;
+      font-size: clamp(36px, 7vw, 56px); font-weight: 300;
+      color: var(--text); line-height: 1.1;
     }
-    header h1 em {
-      font-style: italic;
-      color: var(--gold-light);
-    }
-
+    header h1 em { font-style: italic; color: var(--gold-light); }
     .header-divider {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin: 24px auto;
-      max-width: 320px;
+      display: flex; align-items: center; gap: 14px;
+      margin: 22px auto; max-width: 300px;
     }
     .header-divider::before, .header-divider::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--gold), transparent);
-      opacity: 0.4;
+      content: ''; flex: 1; height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent); opacity: 0.35;
     }
     .divider-gem {
-      width: 8px; height: 8px;
-      background: var(--gold);
-      transform: rotate(45deg);
-      opacity: 0.7;
+      width: 7px; height: 7px; background: var(--gold);
+      transform: rotate(45deg); opacity: 0.65;
     }
+    .header-meta { font-size: 13px; color: var(--text-muted); letter-spacing: 0.04em; }
+    .header-meta span { color: var(--gold); font-weight: 500; }
 
-    .header-meta {
-      font-size: 13px;
-      color: var(--text-muted);
-      letter-spacing: 0.05em;
+    /* Pledge Banner */
+    .pledge-banner {
+      display: flex; flex-direction: column; align-items: center; gap: 20px;
+      background: linear-gradient(135deg, rgba(74,140,111,0.12), rgba(74,140,111,0.04));
+      border: 1px solid rgba(74,140,111,0.28); border-radius: var(--radius);
+      padding: 32px 28px; margin-bottom: 36px;
+      animation: fadeSlideUp 0.7s 0.15s ease both;
     }
-    .header-meta span {
-      color: var(--gold);
-      font-weight: 500;
+    .pledge-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; font-weight: 600; color: var(--text); text-align: center;
     }
+    .pledge-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; width: 100%; }
+    .pledge-item {
+      background: rgba(74,140,111,0.1); border: 1px solid rgba(74,140,111,0.22);
+      border-radius: var(--radius-sm); padding: 18px 14px; text-align: center;
+    }
+    .pledge-icon { font-size: 26px; margin-bottom: 8px; }
+    .pledge-label { font-size: 12px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: #5fac87; }
+    .pledge-sub { font-size: 11.5px; color: var(--text-muted); font-weight: 300; margin-top: 3px; line-height: 1.4; }
 
-    /* ── Intro card ── */
+    /* Intro */
     .intro-card {
-      background: linear-gradient(135deg, rgba(212,175,105,0.08), rgba(74,140,111,0.06));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px 32px;
-      margin-bottom: 40px;
-      position: relative;
-      overflow: hidden;
-      animation: fadeSlideUp 0.7s 0.2s ease both;
+      background: linear-gradient(135deg, rgba(212,175,105,0.07), rgba(212,175,105,0.02));
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 26px 30px; margin-bottom: 36px;
+      position: relative; overflow: hidden;
+      animation: fadeSlideUp 0.7s 0.25s ease both;
     }
-    .intro-card::before {
-      content: '﷽';
-      font-family: 'Amiri', serif;
-      font-size: 80px;
-      position: absolute;
-      right: -10px;
-      top: 50%;
-      transform: translateY(-50%);
-      opacity: 0.04;
-      color: var(--gold);
-      pointer-events: none;
+    .intro-card::after {
+      content: '﷽'; font-family: 'Amiri', serif; font-size: 72px;
+      position: absolute; right: -8px; top: 50%; transform: translateY(-50%);
+      opacity: 0.04; color: var(--gold); pointer-events: none;
     }
-    .intro-card p {
-      font-size: 15px;
-      line-height: 1.8;
-      color: var(--text-soft);
-      font-weight: 300;
-    }
-    .intro-card p strong {
-      color: var(--text);
-      font-weight: 500;
-    }
+    .intro-card p { font-size: 15px; line-height: 1.85; color: var(--text-soft); font-weight: 300; }
+    .intro-card p strong { color: var(--text); font-weight: 500; }
 
-    /* ── Section ── */
+    /* Sections */
     .section {
-      margin-bottom: 12px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      overflow: hidden;
-      animation: fadeSlideUp 0.6s ease both;
+      margin-bottom: 10px; border-radius: var(--radius);
+      border: 1px solid var(--border); background: var(--surface); overflow: hidden;
     }
-    .section:nth-child(1) { animation-delay: 0.1s; }
-    .section:nth-child(2) { animation-delay: 0.15s; }
-    .section:nth-child(3) { animation-delay: 0.2s; }
-    .section:nth-child(4) { animation-delay: 0.25s; }
-    .section:nth-child(5) { animation-delay: 0.3s; }
-    .section:nth-child(6) { animation-delay: 0.35s; }
-    .section:nth-child(7) { animation-delay: 0.4s; }
-    .section:nth-child(8) { animation-delay: 0.45s; }
-
     .section-header {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 22px 28px;
-      cursor: pointer;
-      user-select: none;
-      transition: background 0.2s;
+      display: flex; align-items: center; gap: 16px;
+      padding: 20px 26px; cursor: pointer; user-select: none; transition: background 0.2s;
     }
     .section-header:hover { background: rgba(212,175,105,0.04); }
-
     .section-icon {
-      width: 42px; height: 42px;
-      border-radius: var(--radius-sm);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 20px;
-      flex-shrink: 0;
-      background: var(--gold-dim);
-      border: 1px solid var(--border);
+      width: 40px; height: 40px; border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center; font-size: 19px;
+      flex-shrink: 0; background: var(--gold-dim); border: 1px solid var(--border);
     }
-
     .section-title-wrap { flex: 1; }
-    .section-num {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 2px;
-    }
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 20px;
-      font-weight: 600;
-      color: var(--text);
-      line-height: 1.2;
-    }
-
-    .section-chevron {
-      color: var(--gold);
-      opacity: 0.5;
-      font-size: 18px;
-      transition: transform 0.35s cubic-bezier(.4,0,.2,1), opacity 0.2s;
-    }
-    .section.open .section-chevron {
-      transform: rotate(180deg);
-      opacity: 0.9;
-    }
-
-    .section-body {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.5s cubic-bezier(.4,0,.2,1);
-    }
-    .section.open .section-body { max-height: 2000px; }
-
-    .section-content {
-      padding: 0 28px 26px;
-      border-top: 1px solid var(--border);
-    }
-    .section-content p, .section-content li {
-      font-size: 14.5px;
-      line-height: 1.85;
-      color: var(--text-soft);
-      font-weight: 300;
-    }
-    .section-content p { margin-bottom: 12px; }
+    .section-num { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; color: var(--text); }
+    .chevron { color: var(--gold); opacity: 0.45; font-size: 17px; transition: transform 0.35s cubic-bezier(.4,0,.2,1), opacity 0.2s; }
+    .section.open .chevron { transform: rotate(180deg); opacity: 0.85; }
+    .section-body { max-height: 0; overflow: hidden; transition: max-height 0.5s cubic-bezier(.4,0,.2,1); }
+    .section.open .section-body { max-height: 1200px; }
+    .section-content { padding: 0 26px 24px; border-top: 1px solid var(--border); }
+    .section-content p { font-size: 14.5px; line-height: 1.85; color: var(--text-soft); font-weight: 300; margin-bottom: 10px; }
     .section-content p:last-child { margin-bottom: 0; }
-    .section-content ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-top: 12px;
-    }
-    .section-content li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-    .section-content li::before {
-      content: '';
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--gold);
-      margin-top: 9px;
-      flex-shrink: 0;
-      opacity: 0.7;
-    }
-    .section-content strong {
-      color: var(--text);
-      font-weight: 500;
-    }
+    .section-content strong { color: var(--text); font-weight: 500; }
+    .section-content ul { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .section-content li { display: flex; align-items: flex-start; gap: 12px; font-size: 14.5px; line-height: 1.8; color: var(--text-soft); font-weight: 300; }
+    .section-content li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); margin-top: 10px; flex-shrink: 0; opacity: 0.65; }
+    .box { border-radius: var(--radius-sm); padding: 14px 18px; margin-top: 14px; }
+    .box-green { background: rgba(74,140,111,0.09); border: 1px solid rgba(74,140,111,0.22); }
+    .box-gold  { background: rgba(212,175,105,0.07); border: 1px solid rgba(212,175,105,0.2); }
+    .box p { margin: 0 !important; }
 
-    /* ── Highlight boxes ── */
-    .highlight-box {
-      background: linear-gradient(135deg, rgba(212,175,105,0.07), rgba(212,175,105,0.03));
-      border: 1px solid rgba(212,175,105,0.2);
-      border-radius: var(--radius-sm);
-      padding: 14px 18px;
-      margin: 14px 0;
-    }
-    .highlight-box.green {
-      background: linear-gradient(135deg, rgba(74,140,111,0.1), rgba(74,140,111,0.04));
-      border-color: rgba(74,140,111,0.25);
-    }
-
-    /* ── Contact section ── */
+    /* Contact */
     .contact-card {
       background: linear-gradient(135deg, var(--surface2), var(--surface));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 36px 32px;
-      margin-top: 40px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      animation: fadeSlideUp 0.7s 0.5s ease both;
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 38px 32px; margin-top: 40px; text-align: center;
+      position: relative; overflow: hidden;
+      animation: fadeSlideUp 0.7s 0.4s ease both;
     }
     .contact-card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(212,175,105,0.08), transparent 70%);
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(212,175,105,0.07), transparent 70%);
       pointer-events: none;
     }
-    .contact-card h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 28px;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 8px;
-    }
-    .contact-card p {
-      font-size: 14px;
-      color: var(--text-muted);
-      font-weight: 300;
-      margin-bottom: 24px;
-      line-height: 1.6;
-    }
+    .contact-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+    .contact-card p { font-size: 14px; color: var(--text-muted); font-weight: 300; margin-bottom: 24px; line-height: 1.65; }
     .email-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--gold-dim);
-      border: 1px solid rgba(212,175,105,0.35);
-      border-radius: 999px;
-      padding: 14px 28px;
-      text-decoration: none;
-      transition: all 0.3s;
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--gold-dim); border: 1px solid rgba(212,175,105,0.32);
+      border-radius: 999px; padding: 14px 30px; text-decoration: none; transition: all 0.3s;
     }
     .email-pill:hover {
-      background: rgba(212,175,105,0.15);
-      border-color: rgba(212,175,105,0.6);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(212,175,105,0.12);
+      background: rgba(212,175,105,0.14); border-color: rgba(212,175,105,0.58);
+      transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,175,105,0.1);
     }
-    .email-pill span {
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--gold-light);
-      letter-spacing: 0.01em;
-    }
-    .email-icon {
-      font-size: 18px;
-    }
+    .email-pill span { font-size: 15px; font-weight: 500; color: var(--gold-light); letter-spacing: 0.01em; }
 
-    /* ── Footer ── */
-    footer {
-      text-align: center;
-      margin-top: 48px;
-      padding-top: 32px;
-      border-top: 1px solid var(--border);
-      animation: fadeSlideUp 0.6s 0.6s ease both;
-    }
-    .footer-dua {
-      font-family: 'Amiri', serif;
-      font-size: 18px;
-      color: var(--gold);
-      opacity: 0.7;
-      margin-bottom: 12px;
-    }
-    footer p {
-      font-size: 13px;
-      color: var(--text-muted);
-      font-weight: 300;
-      line-height: 1.7;
-    }
+    /* Footer */
+    footer { text-align: center; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--border); animation: fadeSlideUp 0.6s 0.5s ease both; }
+    .footer-arabic { font-family: 'Amiri', serif; font-size: 19px; color: var(--gold); opacity: 0.65; margin-bottom: 12px; }
+    footer p { font-size: 13px; color: var(--text-muted); font-weight: 300; line-height: 1.8; }
     footer strong { color: var(--text-soft); font-weight: 500; }
 
-    /* ── Animations ── */
-    @keyframes fadeSlideDown {
-      from { opacity: 0; transform: translateY(-24px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes fadeSlideDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeSlideUp   { from { opacity:0; transform:translateY(18px);  } to { opacity:1; transform:translateY(0); } }
 
-    /* ── Scrollbar ── */
-    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar { width: 5px; }
     ::-webkit-scrollbar-track { background: var(--bg); }
-    ::-webkit-scrollbar-thumb { background: rgba(212,175,105,0.25); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb { background: rgba(212,175,105,0.2); border-radius: 3px; }
 
-    /* ── Responsive ── */
-    @media (max-width: 540px) {
-      .page { padding: 32px 16px 60px; }
-      .intro-card, .section-content { padding-left: 20px; padding-right: 20px; }
-      .section-header { padding: 18px 20px; }
-      .contact-card { padding: 28px 20px; }
+    @media (max-width: 520px) {
+      .page { padding: 32px 16px 64px; }
+      .pledge-grid { grid-template-columns: 1fr; }
+      .intro-card, .section-content { padding-left: 18px; padding-right: 18px; }
+      .section-header { padding: 18px 18px; }
+      .contact-card { padding: 28px 18px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Ornaments -->
   <div class="ornament ornament-tl">
-    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0 100 L100 0 L200 100 L100 200 Z" stroke="#d4af69" stroke-width="1" fill="none"/>
-      <path d="M0 100 L50 50 L100 0" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <path d="M50 50 L100 100 L50 150" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <circle cx="100" cy="100" r="40" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <circle cx="100" cy="100" r="20" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <path d="M60 60 L140 60 L140 140 L60 140 Z" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-    </svg>
+    <svg viewBox="0 0 200 200" fill="none"><path d="M0 100 L100 0 L200 100 L100 200 Z" stroke="#d4af69" stroke-width="1"/><circle cx="100" cy="100" r="50" stroke="#d4af69" stroke-width="0.6"/><circle cx="100" cy="100" r="25" stroke="#d4af69" stroke-width="0.6"/><path d="M50 50 L150 50 L150 150 L50 150 Z" stroke="#d4af69" stroke-width="0.5"/><path d="M100 0 L100 200 M0 100 L200 100" stroke="#d4af69" stroke-width="0.3"/></svg>
   </div>
   <div class="ornament ornament-br">
-    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0 100 L100 0 L200 100 L100 200 Z" stroke="#d4af69" stroke-width="1" fill="none"/>
-      <path d="M0 100 L50 50 L100 0" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <path d="M50 50 L100 100 L50 150" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <circle cx="100" cy="100" r="40" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <circle cx="100" cy="100" r="20" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-      <path d="M60 60 L140 60 L140 140 L60 140 Z" stroke="#d4af69" stroke-width="0.5" fill="none"/>
-    </svg>
+    <svg viewBox="0 0 200 200" fill="none"><path d="M0 100 L100 0 L200 100 L100 200 Z" stroke="#d4af69" stroke-width="1"/><circle cx="100" cy="100" r="50" stroke="#d4af69" stroke-width="0.6"/><circle cx="100" cy="100" r="25" stroke="#d4af69" stroke-width="0.6"/><path d="M50 50 L150 50 L150 150 L50 150 Z" stroke="#d4af69" stroke-width="0.5"/><path d="M100 0 L100 200 M0 100 L200 100" stroke="#d4af69" stroke-width="0.3"/></svg>
   </div>
 
   <div class="page">
 
-    <!-- Header -->
     <header>
       <div class="app-badge">
         <div class="app-icon">📖</div>
-        <span>Holy Quran App</span>
+        <span>المصحف المعلم</span>
       </div>
-      <div class="arabic-heading">سياسة الخصوصية</div>
       <h1>Privacy <em>Policy</em></h1>
       <div class="header-divider"><div class="divider-gem"></div></div>
       <p class="header-meta">Effective Date: <span>January 1, 2025</span> &nbsp;·&nbsp; Last Updated: <span>May 2025</span></p>
     </header>
 
-    <!-- Intro -->
+    <div class="pledge-banner">
+      <div class="pledge-title">Our Three Core Commitments</div>
+      <div class="pledge-grid">
+        <div class="pledge-item">
+          <div class="pledge-icon">🚫</div>
+          <div class="pledge-label">No Ads</div>
+          <div class="pledge-sub">100% ad-free experience</div>
+        </div>
+        <div class="pledge-item">
+          <div class="pledge-icon">🔒</div>
+          <div class="pledge-label">No Data</div>
+          <div class="pledge-sub">Nothing collected, ever</div>
+        </div>
+        <div class="pledge-item">
+          <div class="pledge-icon">🛡️</div>
+          <div class="pledge-label">No Third Parties</div>
+          <div class="pledge-sub">Completely independent</div>
+        </div>
+      </div>
+    </div>
+
     <div class="intro-card">
       <p>
-        Welcome to the <strong>Holy Quran App</strong> — a spiritual companion designed to help you read, learn, memorize, and reflect on the Holy Quran with ease and comfort. This Privacy Policy explains how we handle your information when you use our app. We are committed to protecting your privacy and ensuring a safe, transparent experience.
+        <strong>Al-Mus'haf Al-Mu'allim (المصحف المعلم)</strong> is a free, spiritual application built purely for the sake of Allah. It does not collect any personal data, does not display any advertisements, and does not rely on any third-party services. Everything the app does happens entirely on your own device. Your interaction with the Holy Quran remains completely private.
       </p>
     </div>
 
-    <!-- Sections -->
     <div id="sections">
 
       <div class="section open">
         <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">🔍</div>
+          <div class="section-icon">📋</div>
           <div class="section-title-wrap">
-            <div class="section-num">01 — Overview</div>
-            <div class="section-title">Information We Collect</div>
+            <div class="section-num">01 — Data Collection</div>
+            <div class="section-title">We Collect No Information</div>
           </div>
-          <span class="section-chevron">⌄</span>
+          <span class="chevron">⌄</span>
         </div>
         <div class="section-body">
           <div class="section-content">
-            <p>The Holy Quran App is built with your privacy as a priority. We collect <strong>minimal data</strong> necessary to provide and improve the app experience. Here is what we may collect:</p>
+            <p>Al-Mus'haf Al-Mu'allim does <strong>not collect, store, transmit, or process any personal information</strong> from its users — at any time, for any reason. This includes:</p>
             <ul>
-              <li><strong>Reading preferences</strong> — font size, theme (light/dark), and display settings stored locally on your device.</li>
-              <li><strong>Last reading position</strong> — saved on-device to let you resume exactly where you left off.</li>
-              <li><strong>App usage analytics</strong> — anonymous, aggregated data such as which features are used most, to help us improve the app. No personal identifiers are attached.</li>
-              <li><strong>Crash reports</strong> — anonymous error logs to help us fix bugs and ensure stability.</li>
+              <li>Your name, email address, phone number, or any contact details.</li>
+              <li>Your device identifiers, IP address, or geographic location.</li>
+              <li>Your reading habits, bookmarked verses, or progress within the app.</li>
+              <li>Usage analytics, behavior tracking, or crash reports sent anywhere externally.</li>
             </ul>
-            <div class="highlight-box green" style="margin-top:16px;">
-              <p style="margin:0;"><strong>We do not collect</strong> your name, email address, phone number, or any other personally identifiable information unless you contact us directly.</p>
+            <div class="box box-green" style="margin-top:16px;">
+              <p>Any settings you adjust (such as font size or night mode) are saved locally by your phone's own system and <strong>never leave your device</strong>.</p>
             </div>
           </div>
         </div>
@@ -495,46 +284,19 @@
 
       <div class="section">
         <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">🛡️</div>
+          <div class="section-icon">📵</div>
           <div class="section-title-wrap">
-            <div class="section-num">02 — Usage</div>
-            <div class="section-title">How We Use Your Data</div>
+            <div class="section-num">02 — Advertisements</div>
+            <div class="section-title">Completely Ad-Free</div>
           </div>
-          <span class="section-chevron">⌄</span>
+          <span class="chevron">⌄</span>
         </div>
         <div class="section-body">
           <div class="section-content">
-            <p>Any information collected is used solely to:</p>
-            <ul>
-              <li>Provide core app features such as audio recitation playback, verse navigation, and bookmarking.</li>
-              <li>Restore your last reading position and personalized settings across sessions.</li>
-              <li>Improve app performance, fix issues, and enhance the user experience.</li>
-              <li>Respond to your inquiries when you contact our support team.</li>
-            </ul>
-            <p>We <strong>never</strong> use your data for advertising, profiling, or any commercial purposes. The app does not display ads.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">🔊</div>
-          <div class="section-title-wrap">
-            <div class="section-num">03 — Features</div>
-            <div class="section-title">Audio Recitation & Permissions</div>
-          </div>
-          <span class="section-chevron">⌄</span>
-        </div>
-        <div class="section-body">
-          <div class="section-content">
-            <p>The app offers audio recitation playback with verse highlighting to help you follow along with the reciter. To deliver this feature:</p>
-            <ul>
-              <li><strong>Internet access</strong> — required to stream audio recitations from our servers. Audio files may also be cached locally after first play for offline use.</li>
-              <li><strong>Storage permission</strong> — used only to save your reading position, preferences, and optionally cached audio. No personal files are accessed.</li>
-              <li><strong>No microphone access</strong> — the app never requests or uses your microphone.</li>
-            </ul>
-            <div class="highlight-box">
-              <p style="margin:0;">All audio content is streamed over <strong>encrypted (HTTPS)</strong> connections to ensure security and integrity.</p>
+            <p>Al-Mus'haf Al-Mu'allim contains <strong>no advertisements of any kind</strong> — no banners, no pop-ups, no video ads, and no sponsored content of any form.</p>
+            <p>This app was created as a charitable act of devotion (<em>Sadaqah Jariyah</em>) for the Muslim community worldwide. It has always been free and it will always remain free. There is no monetization model of any kind.</p>
+            <div class="box box-gold">
+              <p>Your experience reading and listening to the Holy Quran will never be interrupted or compromised by commercial content.</p>
             </div>
           </div>
         </div>
@@ -542,44 +304,23 @@
 
       <div class="section">
         <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">🌍</div>
+          <div class="section-icon">🌐</div>
           <div class="section-title-wrap">
-            <div class="section-num">04 — Sharing</div>
-            <div class="section-title">Third-Party Services</div>
+            <div class="section-num">03 — Third Parties</div>
+            <div class="section-title">No Third-Party Services</div>
           </div>
-          <span class="section-chevron">⌄</span>
+          <span class="chevron">⌄</span>
         </div>
         <div class="section-body">
           <div class="section-content">
-            <p>We may use trusted third-party services to help operate the app. These services are bound by their own privacy policies and are used only for:</p>
+            <p>The app does <strong>not integrate any third-party SDKs, analytics platforms, advertising networks, social media plugins, or external tracking services</strong> of any kind.</p>
             <ul>
-              <li><strong>Analytics</strong> — anonymous usage statistics (e.g., Firebase Analytics or similar) to understand feature usage patterns.</li>
-              <li><strong>Crash reporting</strong> — tools like Firebase Crashlytics to detect and resolve technical issues.</li>
-              <li><strong>Content delivery</strong> — servers that host Quran audio recitations and translation data.</li>
+              <li>No analytics tools (Google Analytics, Firebase, Mixpanel, or similar).</li>
+              <li>No advertising networks (AdMob, Facebook Ads, or similar).</li>
+              <li>No crash reporting services that transmit data to external servers.</li>
+              <li>No social media integrations or external login systems.</li>
             </ul>
-            <p>We <strong>do not sell, rent, or trade</strong> any user information to third parties under any circumstances.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">💾</div>
-          <div class="section-title-wrap">
-            <div class="section-num">05 — Storage</div>
-            <div class="section-title">Data Retention & Security</div>
-          </div>
-          <span class="section-chevron">⌄</span>
-        </div>
-        <div class="section-body">
-          <div class="section-content">
-            <p>Your preferences and reading position are stored <strong>locally on your device</strong> and are never uploaded to our servers. You can clear this data at any time through your device's app settings.</p>
-            <p>Anonymous analytics data is retained for a limited period (typically 14 months) to enable trend analysis, after which it is automatically deleted.</p>
-            <ul>
-              <li>All data transmission uses industry-standard TLS/SSL encryption.</li>
-              <li>We apply security best practices to protect against unauthorized access.</li>
-              <li>No sensitive religious data (your reading habits, bookmarks) is ever stored on external servers.</li>
-            </ul>
+            <p style="margin-top:12px;">All Quranic content — text, audio recitations, and translations — is either bundled inside the app itself or fetched from our own servers with absolutely no user information attached to any request.</p>
           </div>
         </div>
       </div>
@@ -588,41 +329,18 @@
         <div class="section-header" onclick="toggle(this)">
           <div class="section-icon">👶</div>
           <div class="section-title-wrap">
-            <div class="section-num">06 — Children</div>
-            <div class="section-title">Children's Privacy</div>
+            <div class="section-num">04 — Children</div>
+            <div class="section-title">Safe for All Ages</div>
           </div>
-          <span class="section-chevron">⌄</span>
+          <span class="chevron">⌄</span>
         </div>
         <div class="section-body">
           <div class="section-content">
-            <p>The Holy Quran App is suitable for users of all ages, including children learning Quran recitation and memorization. We do not knowingly collect any personal information from children under the age of 13.</p>
-            <p>The app contains no advertisements, in-app purchases, or social features that could expose children to external content or interactions.</p>
-            <div class="highlight-box green">
-              <p style="margin:0;">If you believe your child has inadvertently provided us with personal information, please contact us immediately at <strong>omran_adam@yahoo.com</strong> and we will promptly delete it.</p>
+            <p>Al-Mus'haf Al-Mu'allim is fully suitable for users of all ages, including young children who are learning to read and memorize the Holy Quran.</p>
+            <p>Since the app collects <strong>absolutely no data</strong>, there are no privacy risks for children or anyone else. No account creation, no forms, and no personal information is ever requested from any user.</p>
+            <div class="box box-green">
+              <p>The app contains no advertisements, no social features, and no links to external websites — making it a completely safe environment for children.</p>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-header" onclick="toggle(this)">
-          <div class="section-icon">✊</div>
-          <div class="section-title-wrap">
-            <div class="section-num">07 — Your Rights</div>
-            <div class="section-title">Your Privacy Rights</div>
-          </div>
-          <span class="section-chevron">⌄</span>
-        </div>
-        <div class="section-body">
-          <div class="section-content">
-            <p>You have full control over your data. You may at any time:</p>
-            <ul>
-              <li><strong>Clear local data</strong> — reset your reading position and preferences via your device's app settings.</li>
-              <li><strong>Opt out of analytics</strong> — disable analytics data collection through the app's settings menu.</li>
-              <li><strong>Request data deletion</strong> — contact us to request deletion of any anonymous data associated with your usage.</li>
-              <li><strong>Ask questions</strong> — reach out to us for any privacy-related inquiries or concerns.</li>
-            </ul>
-            <p>We respond to all privacy requests within <strong>7 business days</strong>.</p>
           </div>
         </div>
       </div>
@@ -631,59 +349,49 @@
         <div class="section-header" onclick="toggle(this)">
           <div class="section-icon">🔄</div>
           <div class="section-title-wrap">
-            <div class="section-num">08 — Updates</div>
+            <div class="section-num">05 — Policy Updates</div>
             <div class="section-title">Changes to This Policy</div>
           </div>
-          <span class="section-chevron">⌄</span>
+          <span class="chevron">⌄</span>
         </div>
         <div class="section-body">
           <div class="section-content">
-            <p>We may update this Privacy Policy from time to time to reflect changes in the app's features or legal requirements. When we make significant changes, we will:</p>
-            <ul>
-              <li>Display a notice within the app informing you of the update.</li>
-              <li>Update the "Last Updated" date at the top of this page.</li>
-              <li>For material changes, provide at least 14 days notice before the new policy takes effect.</li>
-            </ul>
-            <p>Continued use of the app after changes are posted constitutes your acceptance of the updated policy.</p>
+            <p>If we ever make changes to this Privacy Policy, we will update the "Last Updated" date shown at the top of this page and notify users with a notice within the app.</p>
+            <p>Our commitment to <strong>zero data collection, zero advertisements, and zero third-party integrations</strong> is a foundational and permanent principle of this application — it will not change.</p>
           </div>
         </div>
       </div>
 
-    </div><!-- /sections -->
+    </div>
 
-    <!-- Contact -->
     <div class="contact-card">
       <h3>Contact Us</h3>
       <p>
-        Have questions about your privacy or this policy?<br />
-        We're here to help — reach out anytime.
+        Have a question about this Privacy Policy<br />or need any assistance? We're happy to help.
       </p>
       <a class="email-pill" href="mailto:omran_adam@yahoo.com">
-        <span class="email-icon">✉️</span>
+        <span>✉️</span>
         <span>omran_adam@yahoo.com</span>
       </a>
     </div>
 
-    <!-- Footer -->
     <footer>
-      <div class="footer-dua">نسأل الله أن يجعله صدقة جارية</div>
+      <div class="footer-arabic">نسأل الله أن يجعله صدقة جارية وينفع به المسلمين</div>
       <p>
-        Made with devotion for the Muslim community worldwide.<br />
-        <strong>Holy Quran App</strong> — Read, Learn, Memorize &amp; Reflect. <br/>
-        ©️ 2025 Holy Quran App. All rights reserved.
+        Made with sincerity for the Muslim Ummah worldwide.<br />
+        <strong>المصحف المعلم — Al-Mus'haf Al-Mu'allim</strong><br />
+        Read · Listen · Memorize · Reflect<br /><br />
+        ©️ 2025 Al-Mus'haf Al-Mu'allim. All rights reserved.
       </p>
     </footer>
 
-  </div><!-- /page -->
+  </div>
 
   <script>
     function toggle(header) {
-      const section = header.closest('.section');
-      const wasOpen = section.classList.contains('open');
-      section.classList.toggle('open', !wasOpen);
+      header.closest('.section').classList.toggle('open');
     }
 
-    // Smooth staggered reveal on scroll
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
@@ -692,12 +400,12 @@
           observer.unobserve(e.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.06 });
 
     document.querySelectorAll('.section').forEach((el, i) => {
       el.style.opacity = '0';
-      el.style.transform = 'translateY(18px)';
-      el.style.transition = `opacity 0.55s ${0.05 * i}s ease, transform 0.55s ${0.05 * i}s ease`;
+      el.style.transform = 'translateY(16px)';
+      el.style.transition = `opacity 0.5s ${0.07 * i}s ease, transform 0.5s ${0.07 * i}s ease`;
       observer.observe(el);
     });
   </script>
